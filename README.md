@@ -1,7 +1,7 @@
 # Andrew Chu
 **Working on data pipelines, analytics, and LLM agents.**
 
-## What I build.
+## Building...
 **Analytics:** Working on predictive modeling and data pipelines.
 
 **Cloud data engineering:** Designing pipelines from raw sources to analytics-ready tables.
