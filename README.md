@@ -21,7 +21,7 @@ and I have a strong interest in finance.
 |---|---|
 | 🤖 **AI agents & automation** | Multi-agent LLM systems and AI tools that handle real-world decisions and take repetitive work off people's plates |
 | ☁️ **Cloud data engineering** | Pipelines that turn raw sources into clean, analytics-ready tables |
-| 📊 **Analytics** | Predictive modeling, forecasting and dashboards that answer business questions |
+| 📊 **Analytics** | Predictive modeling, forecasting, and dashboards |
 | 🧠 **Machine learning** | New models in progress, coming soon |
 | 💹 **Finance** | Applying data and AI to markets, investing and financial decision-making |
 | 🎮 **Games** | Small games I build for fun on the side |
